@@ -57,7 +57,10 @@
         aria-describedby="amountHelp"
         required>
         </div>
-      </div>
+        
+      <p class="input_error"></p>
+      
+    </div>
 
       <!-- Mortgage Term -->
       <div class="calculator_container">
@@ -84,6 +87,8 @@
         </div>
       </div>
 
+      <p class="input_error"></p>
+
       <!-- Interest Rate -->
        <div class="calculator_container">
         <label for="rate"
@@ -107,6 +112,8 @@
         <span class="input_suffix"    
         aria-hidden="true">%</span>
         </div>
+
+        <p class="input_error"></p>
       </div>
 
 
@@ -125,56 +132,68 @@
             <!-- Interest Only -->
               <div class="choice">
                 <label class="choice_item">
-                <input type="radio" name="type" value="interest-only" checked>
+                <input type="radio" name="type" value="interest-only"/>
                 <span>Interest Only</span>
             </label>
           </div>
+          
+      <p class="input_error"></p>
         </div>
         
       <!-- Submit (No calculator icon)-->
        <div class="actions">
-        <button class="btn btn--primary" type="submit">Caculate Repayments
+        <button class="btn btn--primary" type="submit">
+          <span aria-hidden="true"> <img src="assets/images/icon-calculator.svg" alt="Calculator icon">Calculate Repayments 
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+</form>
+ </section>
+ 
+  <section class="main_rightColumn">
+    <div class="main_rightColumn_default">
+    <div class="main_rightColumn_default_img">
+      <img src="./assets/images/illustration-empty.svg" alt="illustration of an empty calculator">
+    </div>
+    <p class="main_rightColumn_default_title">
+      Results shown here
+    </p>
 
-            </button>
-          </div>
+    <p class="main_rightColumn_default_text">
+
+       Complete the form and click “calculate repayments” to see what 
+      your monthly repayments would be.
+
+    </p>
+    </div>
+
+    <div class="main_rightColumn_results" style="display: none;">
+      <p class="main_rightColumn_results_title">
+        Your results
+      </p>
+      <p class="main_rightColumn_results_text">
+         Your results are shown below based on the information you provided. 
+         To adjust the results, edit the form and click “calculate repayments” again.
+      </p>
+      
+      <div class="resultsContainer">
+        <div class="resultsContainer_monthlyPayments">
+          <p>Your monthly payments</p>
+          <p id="monthlyResult"></p>
+        </div>
+
+         <div class="resultsContainer">
+        <div class="resultsContainer_monthlyPayments">
+          <p>Total you'll repay over the term</p>
+          <p id="totalResult"></p>
         </div>
       </div>
-    </form>
+    </div>
   </section>
 </main>
 
-
-
-
-
-
-  
-
-
-
-
-  <!-- Empty results start -->
-
-  Results shown here
-
-  Complete the form and click “calculate repayments” to see what 
-  your monthly repayments would be.
-
-  <!-- Empty results end -->
-
-  <!-- Completed results start -->
-
-  Your results
-
-  Your results are shown below based on the information you provided. 
-  To adjust the results, edit the form and click “calculate repayments” again.
-
-  Your monthly repayments
-
-  Total you'll repay over the term
-
-  <!-- Completed results end -->
-  
   <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
