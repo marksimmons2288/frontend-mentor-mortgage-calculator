@@ -1,0 +1,7 @@
+/* Media Queries to change the background color when the screen reaches a specific width */
+@media  screen and (min-width: 768px) {
+body{
+    background-color:  hsl(202, 86%, 94%);
+}
+}
+    
