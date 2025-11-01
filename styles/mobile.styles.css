@@ -1,0 +1,13 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Load custom font */
+@font-face {
+    font-family: 'Plus Jakarta Sans' ;
+    src: url('');
+}
