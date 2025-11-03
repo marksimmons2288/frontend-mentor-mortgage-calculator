@@ -29,7 +29,7 @@ body{
 }
 
 .main{
-    background-color: hsl (0, 0%, 100%);
+    background-color: hsl(0, 0%, 100%);
     width: 100%;
     display: flex;
     flex-direction: column;
@@ -75,6 +75,7 @@ body{
     padding: 2rem;
 }
 .calculator_container {
+
     align-items: flex-start;
     width: 100%;
     margin-bottom: 2rem;
@@ -218,3 +219,59 @@ font-family: "Plus Jakarta Bold";
     margin-bottom: 2rem;
     line-height: 22px;
 }
+/* Media Queries to change the background color when the screen reaches a specific width */
+@media  screen and (min-width: 768px) {
+body{
+    background-color:  hsl(202, 86%, 94%);
+}
+.main{ 
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 4rem;
+    gap: 4rem;
+}
+.main_rightColumn {
+    max-width: 480px;
+    background-color: var(--color-slate-900);
+    border-radius: 1rem;
+    padding: 3rem;
+    color: white;
+}
+.main_rightColumn_default,
+.main_rightColumn_results {
+    margin: 0;
+    max-width: 100%;
+    text-align: left;
+}
+}
+    
+/* Media Queries to change the background color when the screen reaches a specific width */
+@media  screen and (min-width: 768px) {
+body{
+    background-color:  hsl(202, 86%, 94%);
+}
+.main{ 
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 4rem;
+    gap: 4rem;
+}
+.main_rightColumn {
+    max-width: 480px;
+    background-color: var(--color-slate-900);
+    border-radius: 1rem;
+    padding: 3rem;
+    color: white;
+}
+.main_rightColumn_default,
+.main_rightColumn_results {
+    margin: 0;
+    max-width: 100%;
+    text-align: left;
+
+
+}
+}
+    
