@@ -28,7 +28,7 @@
           <a href="id" class="site-header_clear"
           id="clearAll"
            aria-describedby="clearHint">Clear All</a>
-          <span id="clearHint" class="sr-only">Resets every field to its default value</span>
+          <span id="clearHint" class="sr-only"></span>
         </div>
       </header>
 
@@ -78,6 +78,7 @@
         type="number"
         inputmode="numeric"
         min="1"
+        max="60"
         step="1"
         placeholder="25"
         aria-describedby="yearsHelp"
@@ -105,6 +106,7 @@
         type="number"
         inputmode="decimal"
         min="0"
+        max="10.0"
         step="0.01"
         placeholder="5.50"
         aria-describedby="rateHelp"
@@ -126,11 +128,10 @@
               <!-- Repayment -->
               <div class="choice">
                 <label class="choice_item">
-                <input type="radio" name="type" value="repayment" checked>
+                <input type="radio" name="type" value="repayment">
                 <span>Repayment</span>
             </label>
             <!-- Interest Only -->
-              <div class="choice">
                 <label class="choice_item">
                 <input type="radio" name="type" value="interest-only"/>
                 <span>Interest Only</span>
@@ -143,18 +144,21 @@
       <!-- Submit (No calculator icon)-->
        <div class="actions">
         <button class="btn btn--primary" type="submit">
-          <span aria-hidden="true"> <img src="assets/images/icon-calculator.svg" alt="Calculator icon">Calculate Repayments 
-          </span>
-        </button>
-      </div>
-    </div>
-  </div>
-</form>
- </section>
+          <span aria-hidden="true" 
+          class="btn_icon">
+            <img src="assets/images/icon-calculator.svg" alt="Calculator icon">
+            </span>
+            <span class="btn_text">Calculate Repayments</span> 
+           </button>
+       </div>
+    </form>
+
  
   <section class="main_rightColumn">
+   
     <div class="main_rightColumn_default">
-    <div class="main_rightColumn_default_img">
+    
+      <div class="main_rightColumn_default_img">
       <img src="./assets/images/illustration-empty.svg" alt="illustration of an empty calculator">
     </div>
     <p class="main_rightColumn_default_title">
@@ -198,5 +202,6 @@
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
   </div>
+  <script src="./js/main.js"></script>
 </body>
 </html>
