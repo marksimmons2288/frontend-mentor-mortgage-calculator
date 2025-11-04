@@ -23,7 +23,7 @@ const interest = interestInput.value;
 const result = computeMortgage(amount, years, interest);
 
 console.log(result);
-
+git 
 });
 
 
